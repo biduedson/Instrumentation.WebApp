@@ -1,0 +1,6 @@
+services:
+  instrumentation.webapp:
+    image: ${DOCKER_REGISTRY-}instrumentationwebapp
+    build:
+      context: .
+      dockerfile: Instrumentation.WebApp/Dockerfile
